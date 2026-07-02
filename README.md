@@ -235,12 +235,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
-## 👤 Author
-
-**Mohammed** — [@Mohxmd-01](https://github.com/Mohxmd-01)
-
----
-
 <div align="center">
 ⚡ Built with passion for smart infrastructure security ⚡
 </div>
